@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+.env
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Project Specific
+debug_last_scan.png
+midi/
